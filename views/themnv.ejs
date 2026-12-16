@@ -1,0 +1,16 @@
+<% include header.ejs %>
+
+  <div class="container-fluid">
+  <form action="/them" method="post" enctype="multipart/form-data">
+    Tên nhân viên mới 
+    <input type="text" name="txtTen" class="form-control"> <br>
+
+    Tuổi nhân viên mới 
+    <input type="number" name="txtTuoi" class="form-control"> <br>
+
+    <input type="file" name="sampleFile" class="form-control" /> <br>
+    
+    <input type="submit" value="Thêm" class="btn btn-success container-fluid">
+  </form>
+  </div>
+<% include footer.ejs %>

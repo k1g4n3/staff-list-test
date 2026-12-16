@@ -1,0 +1,109 @@
+<% include header.ejs %>
+
+  <div class="container-fluid">
+    <h2>DANH SÁCH NHÂN VIÊN</h2>
+    <table class="table table-striped">
+      <thead>
+        <tr>
+          <th>Mã số</th>
+          <th>Tên nhân viên</th>
+          <th>Tuổi</th>
+          <th>Hình</th>
+          <th>Hành động</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% dsnv.forEach(nv=>{ %>
+          <tr>
+            <td>
+              <%= nv._id %>
+            </td>
+            <td>
+              <%= nv.ten %>
+            </td>
+            <td>
+              <%= nv.tuoi %>
+            </td>
+            <td>
+              <img src="/hinhnhanvien/<%= nv.hinh %>" 
+              onerror="this.onerror=null; this.src='/hinhnhanvien/noava.jpg';"
+              alt="" width="100px">
+            </td>
+            <td>
+              <% if (userId) { %>
+              <a href="/sua/<%= nv._id %>" class="btn btn-warning">Sửa</a>
+              <a onclick="hoitruockhixoa('<%= nv._id %>')" class="btn btn-danger">Xóa</a>
+              <% } %>
+            </td>
+          </tr>
+          <% }); %>
+      </tbody>
+    </table>
+
+    <div class="clearfix d-flex justify-content-center align-items-center gap-2 mt-3">
+
+      <a class="btn btn-primary float-left" href="/?txtTen=<%= encodeURIComponent(ten) %>&page=<%= 0 %>"">
+          &larr; &larr; Trang đầu
+      </a>
+    <% 
+      if(tranghientai > 1) {
+    %>
+        <a class="btn btn-primary float-left" href="/?txtTen=<%= encodeURIComponent(ten) %>&page=<%= tranghientai-1 %>"">
+          &larr; Trang trước
+        </a>
+    <% } else { %>
+        <button class="btn btn-primary" disabled>
+            &larr; Trang trước
+        </button>
+    <% } %>
+      <span>
+        Trang <%= tranghientai %> / <%= trangcuoicung %>
+      </span>
+    <%
+        if(tranghientai < trangcuoicung) {
+    %>
+        <a class="btn btn-primary float-right" href="/?txtTen=<%= encodeURIComponent(ten) %>&page=<%= tranghientai+1 %>"">
+          Trang sau &rarr;
+        </a>
+    <% } else { %>
+        <button class="btn btn-primary" disabled>
+            Trang sau &rarr;
+        </button>
+    <% } %>
+      <a class="btn btn-primary float-right" href="/?txtTen=<%= encodeURIComponent(ten) %>&page=<%= trangcuoicung %>"">
+          Trang cuối &rarr; &rarr;
+      </a>
+  </div>
+  </div>
+
+
+
+  <script>
+    function hoitruockhixoa(maso) {
+      Swal.fire({
+        title: "Bạn có đồng ý xóa không?",
+        text: "Không phục hồi được nha",
+        imageUrl: "/hinhnhanvien/speak.gif",
+                    imageWidth: 200,
+                    imageHeight: 200,
+        showCancelButton: true,
+        confirmButtonColor: "#3085d6",
+        cancelButtonColor: "#d33",
+        confirmButtonText: "Tử hình",
+        cancelButtonText: "Lương tâm cắn rứt"
+      }).then((result) => {
+        if (result.isConfirmed)
+          Swal.fire({
+            title: "Xóa sổ!",
+            text: "Nhân viên đã bị hủy diệt.",
+            imageUrl: "/hinhnhanvien/speaksqui.gif",
+                    imageWidth: 200,
+                    imageHeight: 200
+          }).then(_ => {
+            location.href = '/xoa/' + maso;
+          });
+      });
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <% include footer.ejs %>

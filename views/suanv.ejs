@@ -1,0 +1,25 @@
+<% include header.ejs %>
+
+  <div class="container-fluid">
+  <form action="/sua" method="post" enctype="multipart/form-data">
+
+    <input type="hidden" name="txtID" value="<%= nv._id %>"> <br>
+
+    Tên nhân viên mới
+    <input type="text" name="txtTen" value="<%= nv.ten %>" class="form-control"> <br>
+
+    Tuổi nhân viên mới
+    <input type="number" name="txtTuoi" value="<%= nv.tuoi %>" class="form-control"> <br>
+    
+    <% if (nv.hinh) { %>
+    <img src="/hinhnhanvien/<%= nv.hinh %>" alt="" width="100px"> <br>
+    
+    <% } else { %>
+    <img src="/hinhnhanvien/noava.jpg" alt="no avatar" width="100px"> <br>
+    <% } %>
+    <input type="file" name="sampleFile" class="form-control"> <br>
+
+    <input type="submit" value="Sửa" class="btn btn-warning">
+  </form>
+  </div>
+<% include footer.ejs %>

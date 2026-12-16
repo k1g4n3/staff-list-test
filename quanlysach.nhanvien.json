@@ -1,0 +1,157 @@
+[{
+  "_id": {
+    "$oid": "6ad72b78c3df0d558bc1105f"
+  },
+  "ten": "ITC",
+  "tuoi": "456"
+},
+{
+  "_id": {
+    "$oid": "6ad72b7ec3df0d558bc11060"
+  },
+  "ten": "cuayo",
+  "tuoi": "6776",
+  "hinh": "Screenshot 2026-10-31 172147.png"
+},
+{
+  "_id": {
+    "$oid": "6ad72cb348e833ef513bd0f4"
+  },
+  "ten": "iTc",
+  "tuoi": "333"
+},
+{
+  "_id": {
+    "$oid": "6adc486b5347a5e06ebca4f1"
+  },
+  "ten": "ideal",
+  "tuoi": "24",
+  "hinh": "hBbXfgqbwgG0mqvw.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc48775347a5e06ebca4f2"
+  },
+  "ten": "paus",
+  "tuoi": "25",
+  "hinh": "paus.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc48905347a5e06ebca4f3"
+  },
+  "ten": "la creatura",
+  "tuoi": "212",
+  "hinh": "don.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc48ae5347a5e06ebca4f4"
+  },
+  "ten": "yo she he they",
+  "tuoi": "27",
+  "hinh": "ryo.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc48d65347a5e06ebca4f5"
+  },
+  "ten": "mr salt",
+  "tuoi": "28",
+  "hinh": "meur.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc48ed5347a5e06ebca4f6"
+  },
+  "ten": "hongler",
+  "tuoi": "30",
+  "hinh": "hongle.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc490f5347a5e06ebca4f7"
+  },
+  "ten": "wild",
+  "tuoi": "22",
+  "hinh": "heath.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc49235347a5e06ebca4f8"
+  },
+  "ten": "fishmael",
+  "tuoi": "29",
+  "hinh": "ish.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc493a5347a5e06ebca4f9"
+  },
+  "ten": "rodya",
+  "tuoi": "32",
+  "hinh": "rodya.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc49585347a5e06ebca4fa"
+  },
+  "ten": "skincare",
+  "tuoi": "18",
+  "hinh": "sinc.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc496c5347a5e06ebca4fb"
+  },
+  "ten": "nobody",
+  "tuoi": "50",
+  "hinh": "outi.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc497f5347a5e06ebca4fc"
+  },
+  "ten": "buggy",
+  "tuoi": "26",
+  "hinh": "greg.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc49a95347a5e06ebca4fd"
+  },
+  "ten": "verg",
+  "tuoi": "54",
+  "hinh": "verg.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc49ba5347a5e06ebca4fe"
+  },
+  "ten": "vroomvroom",
+  "tuoi": "21",
+  "hinh": "char.gif"
+},
+{
+  "_id": {
+    "$oid": "6adc5d10c4feeec2066ef7e1"
+  },
+  "ten": null,
+  "tuoi": null
+},
+{
+  "_id": {
+    "$oid": "6ae987ac9cfd324baaf3063b"
+  },
+  "ten": "chino",
+  "tuoi": "999",
+  "hinh": "chinodrinc.png"
+},
+{
+  "_id": {
+    "$oid": "6ae987e79cfd324baaf3063c"
+  },
+  "ten": "danteh",
+  "tuoi": "77",
+  "hinh": "danteee.gif"
+}]
