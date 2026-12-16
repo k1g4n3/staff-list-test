@@ -1,0 +1,105 @@
+
+/* Dark Mode */
+body.dark-mode {
+    background-color: #212529;
+    color: white;
+}
+
+body.dark-mode .theme-content {
+    background-color: #212529;
+    color: white;
+}
+
+/* Light Mode */
+body.light-mode {
+    background-color: #ffffff;
+    color: #212529;
+}
+
+body.light-mode .theme-content {
+    background-color: #ffffff;
+    color: #212529;
+}
+
+/* Form elements */
+body.dark-mode input:not([type="submit"]):not([type="button"]),
+body.dark-mode select,
+body.dark-mode textarea {
+    background-color: #343a40;
+    color: white;
+    border-color: #6c757d;
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+    color: #adb5bd;
+}
+
+body.dark-mode input[type="submit"],
+body.dark-mode input[type="button"],
+body.dark-mode .btn {
+    color: inherit;
+}
+
+body.dark-mode .table {
+    color: white;
+}
+
+/* Dropdown */
+body.dark-mode .dropdown-menu {
+    background-color: #212529;
+}
+
+body.dark-mode .dropdown-item {
+    color: white;
+}
+
+body.dark-mode .dropdown-item:hover {
+    background-color: #343a40;
+    color: white;
+}
+
+/* Dark Mode Table */
+body.dark-mode .table {
+    
+    --bs-table-color: #ffffff;
+    --bs-table-bg: #212529;
+    --bs-table-border-color: #dee2e6;
+
+    --bs-table-striped-color: #ffffff;
+    --bs-table-striped-bg: #2c3034;
+
+    color: #ffffff;
+}
+
+/* Table headers and cells */
+body.dark-mode .table th,
+body.dark-mode .table td {
+    color: #ffffff !important;
+}
+
+/* Table rows */
+body.dark-mode .table tbody tr {
+    color: #ffffff !important;
+}
+
+/* Dark Mode Table */
+body.light-mode .table {
+    color: #212529;
+}
+
+body.light-mode .table th,
+body.light-mode .table td {
+    color: #212529 !important;
+}
+
+body.dark-mode #themeToggle:hover {
+    color: #000000;
+}
+
+.btn-warning,
+.btn-warning:hover,
+.btn-warning:focus,
+.btn-warning:active {
+    color: #000000 !important;
+}
